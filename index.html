@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+    <title>Snake Game</title>
+</head>
+<body>
+    <main>
+        <section>
+            <div class="infos">
+                <div class="info">
+                    <h3>High Score:
+                    <span id="high-score">0</span>
+                </h3>
+                </div>
+                <div class="info">
+                    <h3>Score:
+                        <span id="score">0</span>
+                    </h3>
+                </div>
+                <div class="info">
+                    <h3>Time:
+                        <span id="time">00-00</span>
+                    </h3>
+                </div>
+            </div>
+            <div class="board">
+                </div>
+        </section>
+        <div class="modal">
+            <div class="start-game">
+                <h1 class="game-title">🐍 Snake Game</h1>
+    <p class="game-subtitle">Eat the food. Grow your snake. Beat the high score!</p>
+    <button class="btn btn-start">Start Game</button>
+            </div>
+        </div>
+
+        <div class="gameover-modal" id="gameover-modal">
+            <div class="gameover-content">
+                <h2>🎮Game Over!</h2>
+                <p>Your Score: <span id = "final-score">0</span></p>
+                <p>High Score: <span id="🏆final-highscore">0</span></p>
+                <button class="btn btn-restart" id="restart-btn">Restart Game!</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

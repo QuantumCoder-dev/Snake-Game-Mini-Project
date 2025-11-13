@@ -1,0 +1,197 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    
+}
+:root{
+    /*background-color*/
+    --bg-primary-color:#000000e2;
+    --bg-fill-color: #2fb41efe;
+    --bg-food-color:rgb(220, 203, 17);
+    /*text-color*/
+     --text-primary-color:#f6f2f2;
+     /*spacing variables*/
+     --space-xs:4px;
+     --space-sm:8px;
+     --space-md:16px;
+     --space-lg:24px;
+     --space-xl:32px;
+     --space-2xl:40px;
+     --space-3xl:48px;
+
+     /*border colour*/
+     --border-primary-color:#333333;
+   /*border-radius*/
+   --border-radius-xs:4px;
+   --border-radius-sm:8px;
+   --border-radius-md:12px;
+   --border-radius-lg:16px;
+   --border-radius-xl:20px;
+   --border-radius-2xl:24px;
+      
+}
+html{
+    background-color: var(--bg-primary-color);
+    color: var(--text-primary-color);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+main,section{
+    width: 100%;
+    height: 100%;
+}
+
+.btn{
+    padding: var(--space-sm) var(--space-md);
+    border: none;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn:hover{
+    transform: scale(1.1);
+}
+section{
+    padding: var(--space-2xl);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: var(--space-lg);
+
+}
+section .infos{
+ width: 100;
+ display: flex;
+ justify-content: space-between;
+}
+.info{
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--border-primary-color);
+    border-radius: var(--border-radius-sm);
+}
+.board{
+  border:1px solid var(--border-primary-color);
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(50px,1fr));
+  grid-template-rows: repeat(auto-fill,minmax(50px,1fr));
+}
+.block{
+    width: 50px;
+    height: 50px;
+    border: 1px solid var(--border-primary-color);
+}
+.fill{
+   background-color: var(--bg-fill-color);
+   border-radius: 50%;
+   transition:  all 0.1s ease;
+}
+.food{
+    background-color: var(--bg-food-color);
+    border-radius: 50%;
+    box-shadow: 0 0 10px yellow;
+    transition: all 0.2s ease;
+}
+.modal{
+    height: 100vh;
+    width:100vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal .start-game{
+    color: black;
+    border: 2px solid #ffcc00;
+    padding: 40px 60px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.game-title {
+  font-size: 3rem;
+  color: #ffcc00;
+  text-shadow: 0 0 20px #ffcc00;
+  margin-bottom: 20px;
+}
+
+.game-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  color: #f8f8f8;
+  opacity: 0.9;
+}
+
+.btn-start {
+  padding: 12px 28px;
+  background-color: #ffcc00;
+  color: black;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #ffcc00;
+}
+
+.btn-start:hover {
+  transform: scale(1.1);
+  background-color: #ffee58;
+  box-shadow: 0 0 25px #ffcc00;
+}
+.gameover-modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: url('https://t4.ftcdn.net/jpg/14/89/67/17/240_F_1489671791_dsZvwZVu1iVPvmu7wq5WVPH1YChbe9zm.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(2px);
+    z-index:1000;
+}
+.gameover-content{
+    background-color: rgba(0,0,0, 0.8);
+    border: 2px solid #ffcc00;
+    border-radius: 16px;
+    padding: 30px 50px;
+    color: white;
+    text-align: center;
+
+}
+.gameover-content p span{
+    color: #ffcc00;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+.btn-restart {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background-color: #ffcc00;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-restart:hover {
+  transform: scale(1.1);
+  background-color: #ffee58;
+}
